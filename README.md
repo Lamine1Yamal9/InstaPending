@@ -115,7 +115,7 @@ If that fails on Windows, try:
 py --version
 ```
 
-If the dependencies are missing:
+If the dependencies are missing :
 
 ```bash
 python -m pip install -r requirements.txt
