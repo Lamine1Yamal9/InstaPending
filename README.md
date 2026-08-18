@@ -101,21 +101,7 @@ Enter
 
 The program will then process the usernames from the export.
 
-### 8. Important
-
-Do not upload your personal:
-
-```text
-pending_follow_requests.html
-```
-
-to GitHub.
-
-Do not put your Instagram username, password, cookies, session information, or authentication tokens inside the Python code.
-
-Keep the export file local to your computer.
-
-### 9. Troubleshooting
+### 8. Troubleshooting
 
 If Python is not recognized:
 
